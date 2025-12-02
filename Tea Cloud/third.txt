@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tea Cloud</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background: url('../teacloud/element/background.gif') no-repeat;
+            background-size: cover;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .image-container {
+            width: 100%;
+            position: relative;
+        }
+
+        .headertop {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .nav-container {
+            display: flex;
+            width: 100%;
+        }
+
+        .nav-container img {
+            flex: 1;
+            width: 100%;
+            height: 55px;
+            cursor: pointer;
+        }
+
+        .headerbottom {
+            display: block;
+            width: 100%;
+            height: 50px;
+            margin-top: -7px;
+        }
+
+        .footer-container {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            text-align: center;
+        }
+
+        .footer {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            max-width: 70%;
+            margin: 3rem auto;
+            margin-bottom: 7rem;
+            gap: 20px;
+            padding: 20px 20px;
+            border-radius: 10px;
+        }
+
+        .content-text {
+            flex: 1;
+            padding-right: 20px;
+            text-align: center;
+        }
+
+
+        h3,
+        h1,
+        p {
+            margin-bottom: 10px;
+            color: #696d57;
+            ;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="image-container">
+        <a href="teacloud.html">
+            <img class="headertop" src="element/header-top.gif" alt="headertop">
+        </a>
+
+        <div class="nav-container">
+            <img class="navleft" src="element/nav_left.gif" alt="navleft">
+            <a href="aboutus.html">
+                <img class="aboutus" src="element/aboutus.gif" alt="aboutus">
+            </a>
+            <a href="abouttea.html">
+                <img class="abouttea" src="element/abouttea.gif" alt="abouttea">
+            </a>
+            <a href="brewing.html">
+                <img class="brewing" src="element/brewing_down.gif" alt="brewing">
+            </a>
+            <a href="drinking.html">
+                <img class="drinking" src="element/drinking.gif" alt="drinking">
+            </a>
+            <a href="catalog.html">
+                <img class="catalog" src="element/catalog.gif" alt="catalog">
+            </a>
+            <a href="contactus.html">
+                <img class="contactus" src="element/contact.gif" alt="contactus">
+            </a>
+            <img class="navright" src="element/nav_right.gif" alt="navright">
+        </div>
+
+        <img class="headerbottom" src="element/header-bottom.gif" alt="headerbottom">
+
+        <div class="content">
+            <div class="content-text">
+                <h1>brewing: instructions</h1>
+                <h3>View the process of tea being steeped</h3>
+
+                <p>1. The Infuser. In this movie, we'll be brewing tea using what's called an infuser. An infuser is
+                    just like a tea bag,
+                    except that it allows you to buy loose-leaf tea and brew as much as you like. This infuser is on a
+                    chain, so that it can be easily hung inside a tea pot. (But there are also other kinds of infusers
+                    that
+                    are better for brewing a single cup at a time!)</p>
+
+                <p>2. The Tea. This kind of loose leaf Assam tea is of the type that can be purchased at any gourmet
+                    food store. Make
+                    sure that you store it in an air-tight container prior to brewing. Use 1 teaspoon of loose leaf tea
+                    per
+                    cup. Be careful not to spill!</p>
+
+                <p>3. The Water. After placing the infuser in the teapot, it's time to add the water. When a making tea,
+                    the hot water
+                    should always be freshly boiled just before being added.</p>
+
+                <p>4. Steeping. Allow the tea to steep in the boiling water for about 5 minutes before serving.</p>
+            </div>
+        </div>
+
+
+
+        <div class="footer-container">
+            <img class="footer" src="element/footer.gif" alt="footer">
+        </div>
+    </div>
+
+
+</body>
+
+</html>

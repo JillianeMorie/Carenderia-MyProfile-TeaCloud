@@ -1,0 +1,14 @@
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #b95151;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #4bb61a;
+        }
+   

@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5ebeb;
+}
+
+.container {
+    width: 80%;
+    margin: 50px auto;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.phonebook {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #f4f7f3;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.phonebook th, .phonebook td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+    font-size: 1.2em;
+}
+
+.phonebook th {
+    background-color: #ff6363;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.phonebook tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.phonebook tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+.phonebook td {
+    color: #555;
+}
+
+@media screen and (max-width: 600px) {
+    .phonebook, .phonebook thead, .phonebook tbody, .phonebook th, .phonebook td, .phonebook tr {
+        display: block;
+        width: 100%;
+    }
+
+    .phonebook tr {
+        margin-bottom: 15px;
+    }
+
+    .phonebook th {
+        text-align: center;
+    }
+
+    .phonebook td {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px;
+        border: 0;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .phonebook td:before {
+        content: attr(data-label);
+        font-weight: bold;
+        width: 100px;
+    }
+}

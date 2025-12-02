@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tea Cloud</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background: url('../teacloud/element/background.gif') no-repeat;
+            background-size: cover;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .image-container {
+            width: 100%;
+            position: relative;
+        }
+
+        .headertop {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .nav-container {
+            display: flex;
+            width: 100%;
+        }
+
+        .nav-container img {
+            flex: 1;
+            width: 100%;
+            height: 55px;
+            cursor: pointer;
+        }
+
+        .headerbottom {
+            display: block;
+            width: 100%;
+            height: 50px;
+            margin-top: -7px;
+        }
+
+        .footer-container {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            text-align: center;
+        }
+
+        .footer {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .catalogg {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            padding: 0 40px;
+            max-width: 80%;
+            margin: 2rem auto;
+            margin-bottom: 8rem;
+        }
+
+        .catalogg img {
+            width: 100%;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        .catalogg img:hover {
+            transform: scale(1.05);
+        }
+
+        .name {
+            text-align: center;
+            color: #696d57;
+            font-weight: bolder;
+        }
+
+
+        h3,
+        h1,
+        p {
+            margin-bottom: 10px;
+            color: #696d57;
+            ;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="image-container">
+        <a href="teacloud.html">
+            <img class="headertop" src="element/header-top.gif" alt="headertop">
+        </a>
+
+        <div class="nav-container">
+            <img class="navleft" src="element/nav_left.gif" alt="navleft">
+            <a href="aboutus.html">
+                <img class="aboutus" src="element/aboutus.gif" alt="aboutus">
+            </a>
+            <a href="abouttea.html">
+                <img class="abouttea" src="element/abouttea.gif" alt="abouttea">
+            </a>
+            <a href="brewing.html">
+                <img class="brewing" src="element/brewing.gif" alt="brewing">
+            </a>
+            <a href="drinking.html">
+                <img class="drinking" src="element/drinking.gif" alt="drinking">
+            </a>
+            <a href="catalog.html">
+                <img class="catalog" src="element/catalog_down.gif" alt="catalog">
+            </a>
+            <a href="contactus.html">
+                <img class="contactus" src="element/contact.gif" alt="contactus">
+            </a>
+            <img class="navright" src="element/nav_right.gif" alt="navright">
+        </div>
+
+        <img class="headerbottom" src="element/header-bottom.gif" alt="headerbottom">
+
+        <div class="catalogg">
+            <div class="catalog-content">
+                <img src="catalog/kettle_1.gif" alt="ketlle1">
+                <div class="name">Kettle 1</div>
+            </div>
+            <div class="catalog-content">
+                <img src="catalog/teapacket-almond.gif" alt="almond">
+                <div class="name">Almond Tea</div>
+            </div>
+            <div class="catalog-content">
+                <img src="catalog/kettle_2.gif" alt="kettle2">
+                <div class="name">Kettle 2</div>
+            </div>
+            <div class="catalog-content">
+                <img src="catalog/teapacket-black.gif" alt="black">
+                <div class="name">Black Tea</div>
+            </div>
+            <div class="catalog-content">
+                <img src="catalog/kettle_3.gif" alt="kettle3">
+                <div class="name">Kettle 3</div>
+            </div>
+            <div class="catalog-content">
+                <img src="catalog/teapacket-green.gif" alt="green">
+                <div class="name">Green Tea</div>
+            </div>
+            <div class="catalog-content">
+                <img src="catalog/kettle_4.gif" alt="kettle4">
+                <div class="name">Kettle 4</div>
+            </div>
+            <div class="catalog-content">
+                <img src="catalog/teapacket-jasmine.gif" alt="jasmine"">
+                <div class=" name">Jasmine Tea
+            </div>
+        </div>
+        <div class="catalog-content">
+            <img src="catalog/kettle_5.gif" alt="kettle5">
+            <div class="name">Kettle 5</div>
+        </div>
+        <div class="catalog-content">
+            <img src="catalog/teapacket-oolong.gif" alt="oolong">
+            <div class="name">Oolong Tea</div>
+        </div>
+        <div class="catalog-content">
+            <img src="catalog/teapacket-sampler.gif" alt="sampler">
+            <div class="name">Sampler Tea</div>
+        </div>
+        <div class="catalog-content">
+            <img src="catalog/teapacket-sampler.gif" alt="sampler">
+            <div class="name">Sampler Tea</div>
+        </div>
+
+        <div class="footer-container">
+            <img class="footer" src="element/footer.gif" alt="footer">
+        </div>
+    </div>
+
+
+</body>
+
+</html>

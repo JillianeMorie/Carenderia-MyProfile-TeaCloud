@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tea Cloud</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background: url('../teacloud/element/background.gif') no-repeat;
+            background-size: cover;
+        }
+
+        .image-container {
+            flex-grow: 1;
+            position: relative;
+        }
+
+        .headertop {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .nav-container {
+            display: flex;
+            width: 100%;
+        }
+
+        .nav-container img {
+            flex: 1;
+            width: 100%;
+            height: 55px;
+            cursor: pointer;
+        }
+
+        .headerbottom {
+            display: block;
+            width: 100%;
+            height: 50px;
+            margin-top: -7px;
+        }
+
+        .front-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        .front {
+            width: 40%;
+            height: auto;
+        }
+
+        .footer-container {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            text-align: center;
+        }
+
+        .navbar {
+            font-size: 20px;
+
+        }
+
+        .navbar a {
+
+            color: #a3a987;
+            text-decoration: none;
+            margin: 0 10px;
+            font-family: calibri;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+
+
+        .footer {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <div class="image-container">
+        <img class="headertop" src="element/header-top.gif" alt="headertop">
+
+        <div class="nav-container">
+            <img class="navleft" src="element/nav_left.gif" alt="navleft">
+            <a href="aboutus.html">
+                <img class="aboutus" src="element/aboutus.gif" alt="aboutus">
+            </a>
+            <a href="abouttea.html">
+                <img class="abouttea" src="element/abouttea.gif" alt="abouttea">
+            </a>
+            <a href="brewing.html">
+                <img class="brewing" src="element/brewing.gif" alt="brewing">
+            </a>
+            <a href="drinking.html">
+                <img class="drinking" src="element/drinking.gif" alt="drinking">
+            </a>
+            <a href="catalog.html">
+                <img class="catalog" src="element/catalog.gif" alt="catalog">
+            </a>
+            <a href="contactus.html">
+                <img class="contactus" src="element/contact.gif" alt="contactus">
+            </a>
+            <img class="navright" src="element/nav_right.gif" alt="navright">
+        </div>
+
+        <img class="headerbottom" src="element/header-bottom.gif" alt="headerbottom">
+
+        <div class="footer-container">
+            <div class="navbar">
+                <a href="aboutus.html">about us</a> |
+                <a href="abouttea.html">about tea</a> |
+                <a href="brewing.html">brewing</a> |
+                <a href="drinking.html">drinking</a> |
+                <a href="catalog.html">catalog</a> |
+                <a href="contactus.html">contact us</a>
+            </div>
+            <img class="footer" src="element/footer.gif" alt="footer">
+        </div>
+
+
+        <div class="front-container">
+
+            <img class="front" src="element/front_image.jpg">
+        </div>
+
+    </div>
+</body>
+
+</html>

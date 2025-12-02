@@ -1,0 +1,99 @@
+<style>
+       
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background: url('background.gif') no-repeat;
+            background-size: cover;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .image-container {
+            width: 100%;
+            position: relative;
+        }
+
+        .headertop {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .nav-container {
+            display: flex;
+            width: 100%;
+        }
+
+        .nav-container img {
+            flex: 1;
+            width: 100%;
+            height: 55px;
+            cursor: pointer;
+        }
+
+        .headerbottom {
+            display: block;
+            width: 100%;
+            height: 50px;
+            margin-top: -7px;
+        }
+
+        .footer-container {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            text-align: center;
+        }
+
+        .footer {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .catalogg {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            padding: 0 40px;
+            max-width: 80%;
+            margin: 2rem auto;
+            margin-bottom: 8rem;
+        }
+
+        .catalogg img {
+            width: 100%;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        .catalogg img:hover {
+            transform: scale(1.05);
+        }
+
+        .name {
+            text-align: center;
+            color: #1a1f06;
+            font-weight: bolder;
+        }
+
+
+        h3,
+        h1,
+        p {
+            margin-bottom: 10px;
+            color: #1a1f06;
+            ;
+        }
+    </style>

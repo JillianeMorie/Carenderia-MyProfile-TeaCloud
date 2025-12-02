@@ -1,0 +1,150 @@
+<style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-image: url('Carenderia foods.png');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .headert h1 {
+            margin: 0;
+            font-size: 50px;
+        }
+
+        .headert h4 {
+            font-size: 24px;
+            font-weight: 300;
+        }
+
+        #navbar2 {
+            display: flex;
+            justify-content: center;
+            background-color: #333;
+            padding: 10px 0;
+        }
+
+        #navbar2 div {
+            margin: 0 15px;
+        }
+
+        #navbar2 a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            padding: 10px;
+        }
+
+        #navbar2 a:hover {
+            background-color: #575757;
+            border-radius: 5px;
+        }
+
+        main {
+            padding: 40px 20px;
+        }
+
+        h2 {
+            color: #f8b400;
+            font-size: 28px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .welcome-section {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .welcome-section p {
+            font-size: 18px;
+        }
+
+        #explore-menu {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        #explore-menu a {
+            background-color: #f8b400;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+        }
+
+        #explore-menu a:hover {
+            background-color: #d49400;
+        }
+
+        .highlights-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin-top: 50px;
+        }
+
+        .highlight {
+            width: 30%;
+            background-color: #f4f4f4;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .highlight img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .highlight h3 {
+            color: #333;
+            font-size: 22px;
+            margin-top: 15px;
+        }
+
+        .highlight p {
+            font-size: 16px;
+            color: #666;
+        }
+        .cta-section {
+            background-color: #f8b400;
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .cta-section h2 {
+            font-size: 30px;
+        }
+
+        .cta-section p {
+            font-size: 18px;
+            margin: 20px 0;
+        }
+        .cta-section a {
+            background-color: white;
+            color: #f8b400;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+        }
+
+        .cta-section a:hover {
+            background-color: #fff000;
+        }
+    </style>

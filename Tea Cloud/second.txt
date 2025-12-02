@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tea Cloud</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background: url('../teacloud/element/background.gif') no-repeat;
+            background-size: cover;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .image-container {
+            width: 100%;
+            position: relative;
+        }
+
+        .headertop {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .nav-container {
+            display: flex;
+            width: 100%;
+        }
+
+        .nav-container img {
+            flex: 1;
+            width: 100%;
+            height: 55px;
+            cursor: pointer;
+        }
+
+        .headerbottom {
+            display: block;
+            width: 100%;
+            height: 50px;
+            margin-top: -7px;
+        }
+
+        .footer-container {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            text-align: center;
+        }
+
+        .footer {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            max-width: 70%;
+            margin: 0 auto;
+            margin-bottom: 7rem;
+            gap: 20px;
+            padding: 0 20px;
+            border-radius: 10px;
+        }
+
+        .content-text {
+            flex: 1;
+            padding-right: 20px;
+        }
+
+        .content-img {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .content-img img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+
+        }
+
+        h1,
+        p {
+            margin-bottom: 10px;
+            color: #696d57;
+            ;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="image-container">
+        <a href="teacloud.html">
+            <img class="headertop" src="element/header-top.gif" alt="headertop">
+        </a>
+
+        <div class="nav-container">
+            <img class="navleft" src="element/nav_left.gif" alt="navleft">
+            <a href="aboutus.html">
+                <img class="aboutus" src="element/aboutus_down.gif" alt="aboutus">
+            </a>
+            <a href="abouttea.html">
+                <img class="abouttea" src="element/abouttea.gif" alt="abouttea">
+            </a>
+            <a href="brewing.html">
+                <img class="brewing" src="element/brewing.gif" alt="brewing">
+            </a>
+            <a href="drinking.html">
+                <img class="drinking" src="element/drinking.gif" alt="drinking">
+            </a>
+            <a href="catalog.html">
+                <img class="catalog" src="element/catalog.gif" alt="catalog">
+            </a>
+            <a href="contactus.html">
+                <img class="contactus" src="element/contact.gif" alt="contactus">
+            </a>
+            <img class="navright" src="element/nav_right.gif" alt="navright">
+        </div>
+
+        <img class="headerbottom" src="element/header-bottom.gif" alt="headerbottom">
+
+        <div class="content">
+            <div class="content-text">
+                <h1>about us: our goal</h1>
+
+
+                <p>From the farthest reaches of the globe, Tea Cloud brings to the discerning tea connoisseur the widest
+                array of fine teas available. For those with a discriminating palate, we ensure that each tea is hand
+                picked, hand processed, and freshly delivered.</p>
+                
+
+                <p>For those new to the exciting world of tea, we offer guided tutorials on the different types of tea
+                available, a carefully chosen selection of catalog, and concise instructions on purchasing and brewing.</p>
+
+               <p>Teacloud was founded by William and Hilary Rourke in Venice, California after the couple realized that
+                there was a staggering paucity of fine tea retailers and importers in the area. What began as a small
+                neighborhood tea shop quickly became one of the largest specialty tea importers in Southern California,
+                if not the entire United States. It is by means of this growth that Teacloud has been able to extend a
+                level of truly international service that few can match.</p> 
+            </div>
+
+            <div class="content-img">
+                <img class="fields" src="insets/fields.jpg" alt="fields">
+            </div>
+        </div>
+
+        <div class="footer-container">
+            <img class="footer" src="element/footer.gif" alt="footer">
+        </div>
+    </div>
+
+
+</body>
+
+</html>

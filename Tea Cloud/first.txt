@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tea Cloud</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background: url('../teacloud/element/background.gif') no-repeat;
+            background-size: cover;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .image-container {
+            width: 100%;
+            position: relative;
+        }
+
+        .headertop {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .nav-container {
+            display: flex;
+            width: 100%;
+        }
+
+        .nav-container img {
+            flex: 1;
+            width: 100%;
+            height: 55px;
+            cursor: pointer;
+        }
+
+        .headerbottom {
+            display: block;
+            width: 100%;
+            height: 50px;
+            margin-top: -7px;
+        }
+
+        .footer-container {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            text-align: center;
+        }
+
+        .footer {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            max-width: 70%;
+            margin: 0 auto;
+            margin-bottom: 7rem;
+            gap: 20px;
+            padding: 0 20px;
+            border-radius: 10px;
+        }
+
+        .content-text {
+            flex: 1;
+            padding-right: 20px;
+        }
+
+        .content-img {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .content-img img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    
+        }
+
+        h3, h1, p {
+            margin-bottom: 10px;
+            color: #696d57;;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="image-container">
+        <a href="teacloud.html">
+            <img class="headertop" src="element/header-top.gif" alt="headertop">
+        </a>
+
+        <div class="nav-container">
+            <img class="navleft" src="element/nav_left.gif" alt="navleft">
+            <a href="aboutus.html">
+                <img class="aboutus" src="element/aboutus.gif" alt="aboutus">
+            </a>
+            <a href="abouttea.html">
+                <img class="abouttea" src="element/abouttea_down.gif" alt="abouttea">
+            </a>
+            <a href="brewing.html">
+                <img class="brewing" src="element/brewing.gif" alt="brewing">
+            </a>
+            <a href="drinking.html">
+                <img class="drinking" src="element/drinking.gif" alt="drinking">
+            </a>
+            <a href="catalog.html">
+                <img class="catalog" src="element/catalog.gif" alt="catalog">
+            </a>
+            <a href="contactus.html">
+                <img class="contactus" src="element/contact.gif" alt="contactus">
+            </a>
+            <img class="navright" src="element/nav_right.gif" alt="navright">
+        </div>
+
+        <img class="headerbottom" src="element/header-bottom.gif" alt="headerbottom">
+
+        <div class="content">
+            <div class="content-text">
+                <h1>about tea: history</h1>
+                <h3>The Legendary Origins of Tea</h3>
+                <p>The history of tea extends so far into the past that its very origins are shrouded by legend. It is said
+                that Emperor Shen Nung, who ruled China in 2700 BC, used to enjoy relaxing in his garden with a cup of hot
+                water. It was during one of these respites that a tea leaf happened to float down from a nearby bush, and
+                land directly in the Emperor's cup. The new drink quickly became the Emperor's favorite, and a taste for tea
+                quickly spread throughout the aristocracy, and it wasn't long before tea was the favored drink throughout
+                all of China.</p>
+                <p>It was in the 16th century that Portuguese missionaries were seduced by tea's flavor and the intricate
+                customs which surrounding it. A demand for the drink quickly arose, and the Dutch East India Company began
+                importing it into Europe.</p>
+                <p>It's most likely that it was the Japanese green teas which were first to arrive in the west, owing to
+                Japan's liberal trade policies with the Dutch. Initially, tea was chiefly recommended to Europeans for its
+                purported medicinal qualities; it was claimed by the Dutch that tea was a cure for nearly every disease
+                imaginable.</p>
+            </div>
+    
+            <div class="content-img">
+                <img class="history" src="insets/history.jpg" alt="history">
+            </div>
+        </div>
+
+        <div class="footer-container">
+            <img class="footer" src="element/footer.gif" alt="footer">
+        </div>
+    </div>
+
+
+</body>
+
+</html>
